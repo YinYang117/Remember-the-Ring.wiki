@@ -14,7 +14,7 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
 ## Main Page
 * Main Page has a picture of your hero, with your level, experience to next level, and monty python quote for your level
 * Main page has a central area for your lists and tasks within those lists.
-** Organized by (created date) by default
+* Organized by (created date) by default
 * Main page has sidebar for list and task creation options, organization options
 
 ## Login Page
@@ -24,21 +24,21 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
 ## Tasks and Lists
 * A task is a single item. It 2 states of not finished, finished.
 * A List is a group of tasks. 2 states finished, unfinished. It is finished when all tasks inside it are finished.
-** A List when created and initially empty isn't considered finished.
+* A List when created and initially empty isn't considered finished.
 
 ## Tasks
 * Task Name string(50)
 * Task Description string(100)
 * Task Note
-** Task Note is a text field with larger input space for extra details.
+* Task Note is a text field with larger input space for extra details.
 * Task Created on
 * Task Finished on
 * Task Exp given upon completion
 * Bonus: Task User defined due-date.
-** Bonus: would need added states of pre-due-date, coming up soon due-date, today is due-date, past-due. 
+* Bonus: would need added states of pre-due-date, coming up soon due-date, today is due-date, past-due. 
 * Bonus: Users can pick from a template of default tasks.
 * Bonus: Users can edit all values for a task to give more exp for personally challenging tasks for them.
-** Bonus: Restrictions of exp possibilities based on time to finish, or some other logistics.
+* Bonus: Restrictions of exp possibilities based on time to finish, or some other logistics.
 * Bonus: Autocomplete SmartAdd of task properties, aka maybe templates.
 * Bonus: Add repeating tasks that can be finished every week/month
 * Bonus: Remember the milk has sub-tasks. Possibly implement?
@@ -49,7 +49,7 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
 * Lists have a top and bottom half
 * Tasks in the top are not finished. Empty checkbox. Shows exp potential
 * Tasks in the bottom are completed. Exp has been earned. Maybe a graphical way to represent that.
-** Finished tasks are less eye catching, maybe more greyed out, maybe struck-through, or rgba (x, x, x, 0.7) slightly opaque.
+* Finished tasks are less eye catching, maybe more greyed out, maybe struck-through, or rgba (x, x, x, 0.7) slightly opaque.
 * Lists show a summary of Total exp potential (Bonus: amount currently earned / total amount)
 * Lists (if tasks have an estimated time to complete the task) show total time left to complete all tasks in list.
 ^ Like Aa reading estimates on homework.
