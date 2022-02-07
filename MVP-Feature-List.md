@@ -5,6 +5,7 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
 * Users can sign up, log in, and log out.
 * Guest users can do everything but nothing persists.
 * Logged in Users are directed to their main page, with their hero stats, their tasks, and lists.
+* 
 
 ## Landing Page
 * Informational page about our site, what it's for, who might use it
