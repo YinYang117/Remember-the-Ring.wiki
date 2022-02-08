@@ -10,27 +10,27 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
 ## Host on Heroku
 
 ## Tasks
-* Any User can create a new task
-* Any User can update their tasks
-* Any User can view their tasks
-* Any User can delete their tasks
+* Logged in User can create a new task
+* Logged in User can update their tasks
+* Logged in User can view their tasks
+* Logged in User can delete their tasks
 
 ## Lists
-* Any User can create a new list
-* Any User can update their lists
-* Any User can view their lists
-* Any User can delete their lists
+* Logged in User can create a new list
+* Logged in User can update their lists
+* Logged in User can view their lists
+* Logged in User can delete their lists
 
 ## List Summary
-* Any User can create them
-* Any User can view their list summaries
-* Any user can delete their list summaries
-* Any User can edit them
+* Logged in User can create them
+* Logged in User can view their list summaries
+* Logged in user can delete their list summaries
+* Logged in User can edit them
 
 ## Searching?
-* Any User can search through their tasks and lists
-* Any User can change their search terms
-* Any User can delete their search terms
+* Logged in User can search through their tasks and lists
+* Logged in User can change their search terms
+* Logged in User can delete their search terms
 
 ## Production README
 Brief explanation of what the app is and does.
