@@ -27,10 +27,8 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
 * Logged in users can delete their list summaries
 * Logged in Users can edit their list summaries
 
-## Searching?
-* Logged in User can search through their tasks and lists
-* Logged in User can change their search terms
-* Logged in User can delete their search terms
+## Search
+* Logged in User can read search results on their tasks and lists
 
 ## Production README
 Brief explanation of what the app is and does.
