@@ -2,7 +2,7 @@
 # MVP List
 A remember the milk clone, is a website for users to build a to-do list of tasks, complete them, level up, and experience monty python humor or Lord of the Rings throughout their experience.
 
-## New Account Creation, Log in, Log out, and guest demo / features availible without loggin in.
+## New Account Creation, Log in, Log out, and guest
 * Users can sign up, log in, and log out.
 * Guest users can do everything but nothing persists.
 * Logged in Users are directed to their main page, with their hero stats, their tasks, and lists.
