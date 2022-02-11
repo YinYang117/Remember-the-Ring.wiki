@@ -35,6 +35,6 @@
    * In the sidebar for creating / editing lists:
       * `POST /lists`
       * `PUT /lists/:listId`
-   * Also has the form for creating a new task to the current list or editing a task:
+   * Also has the form for creating a new task and adding it to the current list or editing a task:
       * `POST /lists/:listId/tasks`
       * `PUT /lists/:listID/tasks/taskId`
