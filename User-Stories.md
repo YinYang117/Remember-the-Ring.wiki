@@ -130,7 +130,8 @@ As a logged in and registered User I want to be able to delete a list
 
 ### List Categories:
 As a logged in and registered User I want to be able to see my lists organized by category
-* Each 
+* Each list should belong to a category, or the unorganized category
+  * So that I can group similar lists together 
 
 ## Search:
 
