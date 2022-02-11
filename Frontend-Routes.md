@@ -27,7 +27,7 @@
    * Also has the form for creating a new task to the 'all tasks' list:
       * `POST /lists/:listId/tasks`
 
-## /lists/:listId/
+## /lists/:listId
 ### List page for associated listId
 * This page displays the list associated with the listId. On the left there are lists of lists the user has created along with a + button to add more lists. In the center of the screen there is a fully visual list with all its tasks listed inside of it. Inside of the current list you can create new tasks, edit tasks and delete tasks.
    * `GET /lists/:listId`
