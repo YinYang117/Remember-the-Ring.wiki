@@ -3,5 +3,5 @@
 ## /login
 ### Log in page
 * This page displays a log in form
-* * `GET /login`
-* * `POST /login`
+   * `GET /login`
+   * `POST /login`
