@@ -22,3 +22,5 @@
 * This page displays what is basically the home page for a user that is currently signed in. On the left there are lists of lists the user has created along with a + button to add more lists. In the center of the screen there is a fully visual list with all its tasks listed inside of it. By default(if no listId in the url) the list showing is 'all tasks' list which shows every task associated with the current user. Inside of the currently visual list you can create new tasks, edit tasks and delete tasks.
    * `GET /lists`
    * `POST /lists`
+   * Also has the form for creating a new task to the 'all tasks' list:
+      * `POST `
