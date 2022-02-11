@@ -51,6 +51,11 @@ When I'm on the /signup page:
   * I can click a button to create a new task
     * So that I can remember my tasks.
 
+### View
+* As a logged in and registered User I want to be able to view all the tasks that I've created
+  * When I've loggin in, I'd like to see the list containing all tasks by default
+  * When I've selected a different list, I want to see only tasks within that list.
+    * So that I'm instantly able to see my tasks, and able to filter my view of those tasks.
 
 ### Edit:
 * As a logged in and registered User I want to be able to edit my tasks.
@@ -65,9 +70,67 @@ When I'm on the /signup page:
     * So I can delete one or many tasks that I dont want.
 
 ### Complete:
-* As a logged in and registered User I want to be able to complete my taks
-  * When 
-Move with-in Lists:
+* As a logged in and registered User I want to be able to complete my tasks
+  * When I click on a checkbox on that task within my list it will move to the completed section.
+  * It will also add the experience value for that task to the Hero's total experience gain, which may also cause the Hero to level up.
+    * So that I can complete my tasks that I've set and feel rewarded.
+  * It will also add the completed task into a stack of tasks completed
+    * So that I can undo my action if I accidentally click on a checkbox.
+
+## Lists:
+
+### List Creation:
+* As a logged in and registered User I want to be able to create a new list
+  * When I click on a button labeled New List at the top of the list of my lists
+    * Then a modal appears that allows me to enter a list title
+  * When I click on the create this new list button 
+    * If the list had a valid name it will be created and placed in the top of the lists column
+
+### List View:
+* As a logged in and registered User I want to be able to view my lists
+  * When I log in, I want a list containing all tasks to be presented to me be default
+  * When I click on a list on the side bar, I want all the tasks in that list to be presented to me
+    * If a list is empty no tasks should be present
+    * The list that I'm currently viewing should be indicated on the sidebar with a highlight
+      * So that I can quickly see certain categories of my Tasks
+
+### List Edit:
+* As a logged in and registered User I want to be able to edit the title of my lists
+  * When I click on a list a button for editing and deleting will appear next to the list name
+  * When I click on the list edit button I should be prompted with a form that has that list name pre-populated in it
+  * After changing the list name, or not, I can click a confirm button on the form to save my changes
+    * So that I can edit the names of my list for further organization
+
+### List Deletion:
+* As a logged in and registered User I want to be able to delete a list
+  * When I click on a list, a button for editing and deleting will appear next to the list name
+  * When I click on the delete button, a confirmation prompt will appear with two buttons.
+  * When I click the positive confimation, the list will be deleted, along with all tasks in that list
+    * So that I can get rid of lists and their tasks that are no longer needed.
+
+## Search:
+
+### Search view:
+* As a logged in and registered User I want to be able to view the results of a search
+  * After entering my search parameters, all the tasks in my task area will only include tasks that match my query
+    * So that I can find specific tasks easily
+
+### Search edit:
+* As a logged in and registered User I want to be able to edit my searching parameters
+  * After interacting with the search bar, additional search options will be displayed
+    * These options include the searching of Task descriptions during the query
+    * These search options also include the experience amount that a task is worth
+      * So that I can further refine my searches for very specific tasks
+
+### Search Delete:
+* As a logged in and registered User I want to be able to delete my searching parameters
+  * By clicking a small x button in the far right of the search bar to clear any parameters I've entered.
+     * So that I can return to the default way of viewing tasks.
+
+
+
+    
+    
 
 
 
