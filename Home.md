@@ -1,8 +1,3 @@
 Welcome to the remember-the-grail wiki!
-This will be used to plan this project for the rest of the week.
 
-The homepage will have a character
-tasks
-2 lists of tasks
-
-current level.
+Although we're locked into this name on Github (as far as my knowledge goes) this project will be refered to as Remember the Ring instead. We've shifted form a monty-python theme into a Lord of the Rings theme.
