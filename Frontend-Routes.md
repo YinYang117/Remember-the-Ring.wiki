@@ -26,7 +26,7 @@ This page displays what is basically the home page for a user that is currently 
    * `PUT /lists/:listId`
 * Also has the form for creating a new task to the 'all tasks' list:
    * `POST /lists/:listId/tasks`
-   * `PUT /lists/:listID/tasks/taskId`
+   * `PUT /lists/:listID/tasks/:taskId`
 
 ## /lists/:listId
 ### List page for associated listId
@@ -37,4 +37,4 @@ This page displays the list associated with the listId. On the left there are li
    * `PUT /lists/:listId`
 * Also has the form for creating a new task and adding it to the current list or editing a task:
    * `POST /lists/:listId/tasks`
-   * `PUT /lists/:listID/tasks/taskId`
+   * `PUT /lists/:listID/tasks/:taskId`
