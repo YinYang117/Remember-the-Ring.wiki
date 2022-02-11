@@ -3,7 +3,7 @@
 ## Users
 ### Sign Up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-When I'm on the /signup page:
+* When I'm on the /signup page:
   * I would like to be able to enter my first name, last name, email, and preferred password on a clearly laid out form.
   * I would like the website to log me in upon successful completion of the sign-up form.
     * So that I can seamlessly access the site's functionality
@@ -18,10 +18,10 @@ When I'm on the /signup page:
 
 ### Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-When I'm on the /login page:
-* I would like to be able to enter my email and password on a clearly laid out form.  
-* I would like the website to log me in upon successful completion of the lob-up form.
-  * So that I can seamlessly access the site's functionality
+* When I'm on the /login page:
+  * I would like to be able to enter my email and password on a clearly laid out form.  
+  * I would like the website to log me in upon successful completion of the lob-up form.
+    * So that I can seamlessly access the site's functionality
 
 * When I enter invalid data on the log-up form:
   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
@@ -47,36 +47,51 @@ When I'm on the /login page:
 
 ### Create
 * As a logged in and registered User I want to be able to create a new task
-  * When I’m in a list 
-  * I can click a button to create a new task
-    * So that I can remember my tasks.
+* When I click a button on the left titled "new task" it will prompt me with a form
+  * I can fill out the form to create a new task
+  * The new task will be created within the list that I'm currently in
+    * Or will default to the hidden uncategorized tasks list
+      * So that I can remember my tasks and have them organized after creation.
 
 ### View
 * As a logged in and registered User I want to be able to view all the tasks that I've created
-  * When I've loggin in, I'd like to see the list containing all tasks by default
-  * When I've selected a different list, I want to see only tasks within that list.
-    * So that I'm instantly able to see my tasks, and able to filter my view of those tasks.
+  * When I've loggin in, I'd like to all tasks by default
+  * When I've selected a list, I want to see only tasks within that list.
+    * So that I'm able to see my tasks and filter my view based on my current list selection.
 
 ### Edit:
 * As a logged in and registered User I want to be able to edit my tasks.
-  * When I’ve selected a task an edit button (and delete) will appear to the right of the task title.
+  * When I’ve selected a task, an edit (and delete) button will appear to the right of the task.
   * I can click on an edit button and an edit form (same as new task creation) appears pre-populated with the values already in that task.
-    * So that I can update them
+    * I can confirm my changes to patch the task with a confirm button.
+    * I can cancel my changes with a cancel button with removes the edit form for that task and leaves the task unaltered.
+      * So that I can change my task details .
 
 ### Delete:
 * As a logged in and registered User I want to be able to delete my tasks
-  * When I’ve clicked on a task a delete (and edit) button will appear to the right of the task title.
-  * If I click on multiple tasks, a delete all button appears at the top of the tasks on the right
+  * When I’ve clicked on a task a delete (and edit) button will appear to the right of the task.
+  * If I click on multiple tasks, a delete all button appears above the tasks to the right
     * So I can delete one or many tasks that I dont want.
 
 ### Complete:
-* As a logged in and registered User I want to be able to complete my tasks
-  * When I click on a checkbox on that task within my list it will move to the completed section.
-  * It will also add the experience value for that task to the Hero's total experience gain, which may also cause the Hero to level up.
+As a logged in and registered User I want to be able to complete my tasks.
+* When I click on the "complete this task" checkbox for a task it will disappear from the upper 'to-do' list area.
+  * And reappear at the top of my completed tasks in the lower list area.
+  * And will also be struck through, partially opaque, and / or greyed out.
     * So that I can complete my tasks that I've set and feel rewarded.
+
+### Undo:
+As a logged in and registered User I want to be able to complete my tasks
+* When I click on the "complete this task" checkbox for a task it will disappear from the upper 'to-do' list area.
   * It will also add the completed task into a stack of tasks completed
     * So that I can undo my action if I accidentally click on a checkbox.
 
+### Gain Experience:
+As a logged in and registered User I want to be able to complete my tasks
+* I click on the "complete this task" checkbox for a task. 
+  * This action will also add the experience value for that task to the Hero's total experience gain
+    * Which may trigger the Hero to level up.
+  
 ## Lists:
 
 ### List Creation:
@@ -117,7 +132,7 @@ When I'm on the /login page:
 
 ### Search edit:
 * As a logged in and registered User I want to be able to edit my searching parameters
-  * After interacting with the search bar, additional search options will be displayed
+  * After interacting with the search bar, additional search options will be displayed:
     * These options include the searching of Task descriptions during the query
     * These search options also include the experience amount that a task is worth
       * So that I can further refine my searches for very specific tasks
