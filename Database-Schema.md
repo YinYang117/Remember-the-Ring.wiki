@@ -21,7 +21,8 @@
 | completed | boolean | not null |
 | list_id | integer | not null |
 | user_id | integer | not null |
-| completion_date | string | |
+| due_date | string | |
+| due_time | string | |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
