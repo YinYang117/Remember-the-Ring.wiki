@@ -8,6 +8,7 @@
 | email | string | not null, unique |
 | hashed_password | string.binary | not null |
 | current_level | integer | not null |
+| current_exp | integer | not null |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
