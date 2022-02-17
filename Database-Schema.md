@@ -20,7 +20,7 @@
 | description | string | |
 | experience_reward | integer | not null |
 | completed | boolean | not null |
-| list_id | integer | not null |
+| list_id | integer | |
 | user_id | integer | not null |
 | due_date | string | |
 | due_time | string | |
@@ -36,18 +36,7 @@
 | id | integer | not null, primary key |
 | title | string | not null |
 | user_id | integer | not null |
-| category_id | integer | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 * user_id references users table
-* category_id references categories table
-
-## categories
-| column name | data type | details |
-|-------------|-----------|---------|
-| id | integer | not null, primary key |
-| name | string | not null |
-| user_id | integer | not null |
-
-* user_id references users table  
