@@ -8,5 +8,5 @@ This web app uses the following API routes to dynamically update the page to cre
 ## Tasks
 * A logged in user may create, edit or delete their own tasks without causing a refresh/redirect.
    * `POST /api/lists/:listId/tasks/:taskId`
-   * `PUT /api/lists/:listId/tasks/:taskId`
-   * `DELETE /api/lists/:listId/tasks/:taskId`
+   * `PUT /api/tasks/:taskId`
+   * `DELETE /api/tasks/:taskId`
