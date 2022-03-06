@@ -1,34 +1,21 @@
-# Remember-The-Grail / Remember-The-Ring
+# Remember-The-Ring
 # MVP List
-A remember the milk clone, is a website for users to build a to-do list of tasks, complete them, level up, and experience monty python humor or Lord of the Rings throughout their experience.
+A remember the milk clone. Remember the Ring is a website for users to build a to-do list.
 
 ## New Account Creation, Log in, Log out, and guest
 * Users can sign up, log in, and log out.
-* Guest users can do everything but nothing persists.
-* Logged in Users are directed to their main page, with their hero stats, their tasks, and lists.
+* When a User logins, they are directed to their main page, with their tasks and lists.
 
 ## Host on Heroku
+Hosted on Heroku at https://remember-the-ring-app.herokuapp.com/
 
 ## Tasks
 * Logged in Users can create a new task
+	@@ -22,22 +22,7 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
 * Logged in Users can delete their lists
 
 ## Search
-* Logged in User can read search results on their tasks and lists
+* Logged in User can search through their tasks and read the results
 
 ## List Summary
-* Logged in Users can create list summaries
-* Logged in Users can view their list summaries
-* Logged in users can delete their list summaries
-* Logged in Users can edit their list summaries
-
-
-## Production README
-* Brief explanation of what the app is and does.
-* How to start development environment
-* Technologies used
-* Link to live site
-* Link to Wiki docs
-* Discussion of two features that show off the team's technical abilities
-* Discussion of both challenges faced and the way the team solved them
-* Code snippets to highlight the best code
+* Logged in User will see how many tasks they have active
