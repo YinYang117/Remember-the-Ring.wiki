@@ -18,6 +18,8 @@
 | world | string | not null |
 | description | string | |
 | price | string | |
+| createdAt | timestamp | |
+| updatedAt | timestamp | |
 
 ## Bookings
 | column name | data type | details |
