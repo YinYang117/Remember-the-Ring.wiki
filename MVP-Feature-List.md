@@ -1,32 +1,35 @@
+# Remember-The-Grail / Remember-The-Ring
 # MVP List
-BlizzCamp is a HipCamp clone for fantastical locations.
+A remember the milk clone, is a website for users to build a to-do list of tasks, complete them, level up, and experience monty python humor or Lord of the Rings throughout their experience.
 
-## New Account Creation, Log in, Log out, and guest.
-* A new User can sign up.
-* A User maybe log in.
-* A logged in User maybe log out.
-* A Demo user will be availible that can interact with the site as a logged in User.
+## New Account Creation, Log in, Log out, and guest
+* Users can sign up, log in, and log out.
+* Guest users can do everything but nothing persists.
+* Logged in Users are directed to their main page, with their hero stats, their tasks, and lists.
 
 ## Host on Heroku
-Hosted on Heroku at https://
 
-## Spots
-* A logged in User can post a new spot.
-* A logged in User can see all their spots.
-* Any User can see all spots that exist.
-* A logged in User can edit their own spots.
-* A logged in User can delete their own spots.
+## Tasks
+* Logged in Users can create a new task
+	@@ -22,22 +22,7 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
+* Logged in Users can delete their lists
 
-## Bookings
-* A logged in User can create a booking for a spot that is availible during their time window.
-* A logged in User can see all the bookings they have with all spots.
-* A logged in User can see all the bookings for spots they have posted / own. 
-* A logged in User may edit their booking, and will have extra dialogue interactions if editing within a week of that booking's start time.
-* A loggin in User may delete (cancel) a booking, and will have extra dialogue interactions if deleting within a week of that booking's start time.
+## Search
+* Logged in User can read search results on their tasks and lists
+
+## List Summary
+* Logged in Users can create list summaries
+* Logged in Users can view their list summaries
+* Logged in users can delete their list summaries
+* Logged in Users can edit their list summaries
 
 
-## Reviews
-* Any User can see all Reviews left for a Spot.
-* A logged in User create a review for a Spot (after they've created a booking at that spot, kept it, and the present date is equal to or later than that booking date).
-* A logged in User may edit their Reviews.
-* A logged in User may delete their Reviews.
+## Production README
+* Brief explanation of what the app is and does.
+* How to start development environment
+* Technologies used
+* Link to live site
+* Link to Wiki docs
+* Discussion of two features that show off the team's technical abilities
+* Discussion of both challenges faced and the way the team solved them
+* Code snippets to highlight the best code
