@@ -1,52 +1,42 @@
 # Database Schema
-## Users
+## users
 | column name    | data type     | details     |
 |----------------|---------------|-------------|
 | id            | integer      | not null, primary key |
-| username | string | not null |
+| first_name | string | not null |
+| last_name | string | not null |
 | email | string | not null, unique |
 | hashed_password | string.binary | not null |
+| current_level | integer | not null |
+| current_exp | integer | not null |
 | created_at | datetime | not null|
 | updated_at | datetime | not null|
 
-## Spots
+## tasks
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
-| user_id | integer | not null |
-| universe | string | not null |
-| world | string | not null |
+| title | string | not null |
 | description | string | |
-| price | string | |
-| createdAt | timestamp | |
-| updatedAt | timestamp | |
+| experience_reward | integer | not null |
+| completed | boolean | not null |
+| list_id | integer | |
+| user_id | integer | not null |
+| due_date | string | |
+| due_time | string | |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
-## Bookings
+* list_id references lists table
+* user_id references users table
+
+## lists
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
+| title | string | not null |
 | user_id | integer | not null |
-| spot_id | integer | not null |
-| startDate | datetime | not null |
-| endDate | datetime | not null |
-| createdAt | timestamp | |
-| updatedAt | timestamp | |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
 
-## Images
-| column name | data type | details |
-|-------------|-----------|---------|
-| id | integer | not null, primary key |
-| user_id | integer | not null |
-| url | string | |
-| createdAt | timestamp | |
-| updatedAt | timestamp | |
-
-## Reviews
-| column name | data type | details |
-|-------------|-----------|---------|
-| id | integer | not null, primary key |
-| user_id | integer | not null |
-| spot_id | integer | not null |
-| review | string | not null |
-| createdAt | timestamp | |
-| updatedAt | timestamp | |
+* user_id references users table
