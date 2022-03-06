@@ -18,3 +18,33 @@
 | world | string | not null |
 | description | string | |
 | price | string | |
+
+## Bookings
+| column name | data type | details |
+|-------------|-----------|---------|
+| id | integer | not null, primary key |
+| user_id | integer | not null |
+| spot_id | integer | not null |
+| startDate | datetime | |
+| endDate | datetime | |
+| createdAt | timestamp | |
+| updatedAt | timestamp | |
+
+## Images
+| column name | data type | details |
+|-------------|-----------|---------|
+| id | integer | not null, primary key |
+| user_id | integer | not null |
+| url | string | |
+| createdAt | timestamp | |
+| updatedAt | timestamp | |
+
+## Reviews
+| column name | data type | details |
+|-------------|-----------|---------|
+| id | integer | not null, primary key |
+| user_id | integer | not null |
+| spot_id | integer | not null |
+| review | string | not null |
+| createdAt | timestamp | |
+| updatedAt | timestamp | |
