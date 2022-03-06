@@ -25,8 +25,8 @@
 | id | integer | not null, primary key |
 | user_id | integer | not null |
 | spot_id | integer | not null |
-| startDate | datetime | |
-| endDate | datetime | |
+| startDate | datetime | not null |
+| endDate | datetime | not null |
 | createdAt | timestamp | |
 | updatedAt | timestamp | |
 
