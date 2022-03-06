@@ -6,5 +6,5 @@ This web app uses the following API routes.
 * 'DELETE /session/'
 * 'GET /session/'
 
-## /users/
+## Users
 * 'POST /users/'
