@@ -11,7 +11,6 @@ Hosted on Heroku at https://remember-the-ring-app.herokuapp.com/
 
 ## Tasks
 * Logged in Users can create a new task
-	@@ -22,22 +22,7 @@ A remember the milk clone, is a website for users to build a to-do list of tasks
 * Logged in Users can delete their lists
 
 ## Search
